@@ -1,0 +1,353 @@
+/* Normalize css added */
+/* @import url(normalize.css); */
+
+/* Font awesome css added */
+/* @import url(font-awesome.min.css); */
+
+
+/* Google fonts added */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Betania+Patmos+GDL&family=Lobster&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+body {
+    font-family: "Roboto", sans-serif;
+}
+
+
+/*Common code for all css*/
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    margin: auto;
+    overflow: hidden;
+}
+
+.container::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+}
+
+.text-center {
+    text-align: center;
+}
+
+h2 {
+    font-size: 18px;
+    font-weight: bold;
+    color: #444444;
+    text-transform: uppercase;
+}
+
+.col-4 {
+    width: 33.3333%;
+    float: left;
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+h3 {
+    font-size: 17px;
+    font-weight: bold;
+    color: #444444;
+}
+
+
+
+figure {
+    margin: 0;
+}
+
+/*Header starts*/
+#header {
+    background-color: #35E542;
+}
+
+#header h1 {
+    float: left;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    color: #ffffff;
+}
+
+#header nav {
+    float: right;
+    margin-top: 40px;
+}
+
+#header li {
+    display: inline-block;
+
+}
+
+#header li>a {
+    text-decoration: none;
+    color: #ffffff;
+    text-transform: uppercase;
+    /* font-size: 14px; */
+    margin-right: 30px;
+    font-weight: bold;
+}
+
+
+/* Banner part starts  */
+#banner span {
+
+    color: #35E542;
+}
+
+#banner img {
+    width: 50%;
+    height: auto;
+    padding: 0px 0px 0px 0px;
+    margin: 0 0 0 0px;
+    float: right;
+}
+
+
+#banner h1 {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    font-size: 60px;
+    padding: 200px 0px 0px 50px;
+    margin: 0px 0px 0px 0px;
+
+}
+
+/* Service part starts */
+
+#service h2 {
+    padding: 20px 0;
+    font-size: 40px;
+    text-transform: none;
+}
+
+
+#service figure {
+    background-color: #d5d5d5 padding: 15px;
+    margin: 0px 0px 0px 0px;
+    width: 350px;
+    height: 500px;
+}
+
+
+
+
+#service .col-10 {
+    width: 33.3333%;
+    float: left;
+    padding-right: 5px;
+    padding-left: 5px;
+    padding-top: 55px;
+    padding-bottom: 5px;
+    margin: 0px 0px 0px 0px;
+
+
+
+}
+
+#service col-10 {
+    text-align: center;
+}
+
+#service {
+
+
+    padding: 50px;
+    margin: 20px;
+
+    text-align: center;
+}
+
+/*image part starts*/
+
+#banner-2>.row {
+    position: absolute;
+    color: #ffffff;
+    padding: 400px 0px 0px 800px;
+}
+
+#banner-2>.row>h2 {
+
+    color: #ffffff;
+}
+
+#banner-2 img {
+
+    overflow: hidden;
+    width: 100%;
+    height: auto;
+
+}
+
+/*footer parts starts*/
+
+#footer .container {
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+#footer>.container figure {
+
+    padding-top: 100px;
+    padding-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 800px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: 150px;
+    margin-right: 0px;
+}
+
+#footer>.container>img {
+    float: right;
+    width: 500px;
+    height: auto;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 00px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: 0px;
+    margin-right: 150px;
+}
+
+
+
+
+/* Service part starts */
+/* #service{ 
+    background-color: #f9f9f9;
+    padding-top: 80px;
+    padding-bottom: 50px;
+}
+
+#service figure{
+    background-color: #ffffff;
+    padding: 15px;
+}
+#service h2{
+    padding-top: 30px;
+    padding-bottom: 20px;
+}
+
+/* Latest Instagram shots part starts */
+/*#instagramShots{
+    background-color: #2c2c2c;
+    padding-top: 80px;
+    padding-bottom: 50px;
+    color: #d5d5d5;
+}
+
+#instagramShots h1{
+    padding-bottom: 30px;
+}
+#instagramShots .instagramPage{
+    height: 50px;
+    width: 240px;
+    border: 2px solid grey;
+    overflow: hidden;
+    margin-top: 300px;
+    margin-left: 450px;
+    padding:10px;
+}
+#instagramShots .instagramPage a{
+    color: greenyellow;
+    font-size: 20px;
+}
+
+/* FROM THE JOURNAL */
+/*#journal{
+    background-color: #f9f9f9;
+    padding-top: 80px ;
+    padding-bottom: 50px;
+}
+#journal figure{
+    background-color: #ffffff;
+    border: 1px solid #ffffff;
+    padding: 10px;
+}
+#journal .continueReading a{
+    text-decoration: none;
+    border-bottom: 3px solid purple;
+    font-weight: bold;
+    color: blue;
+}
+#journal h1{
+    padding-bottom: 30px;
+}
+
+/* A LITTLE ABOUT ME*/
+/*#mySelf{
+    background-color: #f9f9f9;
+    padding-top: 80px ;
+    padding-bottom: 50px;
+}
+#mySelf .col-5{
+   float: left;
+   width:45%;
+}
+#mySelf .img-responsive{
+    float: left;
+    padding-right: 10px;
+}
+#mySelf .col-6{
+    float: left;
+   width:45%;
+   margin-left: 100px;
+}
+#mySelf .fa{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Get in Touch */
+/*#getTouch{
+    background-color: #373737;
+    padding-top: 80px;
+    padding-bottom: 50px ;
+    color: #c2c2c2;
+}
+#getTouch .col-7{
+    float: left;
+    width: 25%;
+    padding: 20px;
+}
+/* Footer part starts */
+/*#footer{
+    background-color: #333333;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    color: #c2c2c2;
+}
+#footer .copyRight{
+    float: left;
+    padding-top: 15px;
+}
+#footer .icon{
+    float: right;
+    padding-top: 15px;
+}
+#footer .fa{
+    height: 50px;
+    width: 50px;
+    border-radius: 100%;
+    border: 2px solid grey;
+    padding: 15px;
+    color: goldenrod;
+}
+#footer .fa:hover{
+    color: greenyellow;
+}
